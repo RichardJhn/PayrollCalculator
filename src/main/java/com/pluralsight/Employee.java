@@ -1,10 +1,16 @@
 package com.pluralsight;
 
 public class Employee {
-    int employeeID = Integer.parseInt(parts[1]);
-    String name = part[2];
-    int hoursWorked = part[3];
-    int payRate = part[4];
+    int employeeID;
+    String name;
+    float hoursWorked;
+    double payRate;
+    public Employee(int employeeID, String name, float hoursWorked, double payRate){
+        this.employeeID = employeeID;
+        this.name = name;
+        this.hoursWorked = hoursWorked;
+        this.payRate = payRate;
+    }
 
 
     int getEmployeeID(){
@@ -19,13 +25,13 @@ public class Employee {
     public void setName(String name){
         this.name = name;
     }
-    int getHoursWorked(){
+    float getHoursWorked(){
         return hoursWorked;
     }
     public void setHoursWorked(int hoursWorked){
         this.hoursWorked = hoursWorked;
     }
-    int getPayRate(){
+    double getPayRate(){
         return payRate;
     }
     public void setPayRate(int payRate){
